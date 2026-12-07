@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Runtime & Generated artifacts
+database/*.db
+database/*.db-journal
+models/*.pt
+models/*.npz
+models/*.json
+backend/results/*.csv
+backend/results/*.json
+*.log
+.env
+
+# Keep dataset untouched and out of git if large
+Home-Appliance-Control-Dataset-main/
+datasets/
